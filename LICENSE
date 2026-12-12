@@ -1,0 +1,32 @@
+Bogotá construida por usos — visor 3D
+Copyright (c) 2026 Carlos Sebastián Castañeda Salamanca
+
+El visor (diseño, interfaz, textos, gráficos, código y datos procesados que se
+publican en este repositorio) se distribuye bajo la licencia
+Creative Commons Atribución-NoComercial-SinDerivadas 4.0 Internacional
+(CC BY-NC-ND 4.0).
+
+Texto legal completo: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.es
+Resumen: https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es
+
+En síntesis, usted puede compartir y enlazar el visor citando al autor, siempre
+que no lo haga con fines comerciales y no distribuya versiones modificadas o
+adaptadas. Cualquier otro uso requiere autorización escrita del autor.
+
+El código del visor se publica solo en forma compilada. Este repositorio no
+incluye el código fuente ni los scripts de procesamiento de datos, y su
+publicación no implica ninguna licencia sobre ellos.
+
+FUENTES DE DATOS
+Los datos de origen se usan bajo sus propias licencias y se reconocen así:
+- Unidad Administrativa Especial de Catastro Distrital (UAECD) – Datos Abiertos
+  Bogotá: Construcción, Predios y Grupo de uso por manzana. Licencia
+  Creative Commons Atribución 4.0 (CC BY 4.0).
+- IDECA – Infraestructura de Datos Espaciales de Bogotá: catálogo de objetos
+  (dominio de usos 300006) y capas de referencia. CC BY 4.0.
+- Secretaría Distrital de Planeación (SDP): barrios legalizados, unidades de
+  planeamiento local (UPL) y estratificación por manzana. Datos Abiertos Bogotá.
+
+Este visor es un trabajo independiente. No es una publicación oficial de la
+UAECD, la SDP, la Caja de la Vivienda Popular ni de ninguna otra entidad
+distrital.
